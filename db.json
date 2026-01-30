@@ -10,6 +10,28 @@
       "hospitals": 3,
       "disasters": "None",
       "mediaNoise": "Elevated"
+    },
+    {
+      "location": "Nairobi, Nairobi County, Kenya",
+      "date": "2026-01-30",
+      "weather": "Partly cloudy, 20.3°C",
+      "sunset": "06:52 PM",
+      "hospitals": "59",
+      "disasters": "No nearby disasters",
+      "mediaNoise": "High",
+      "notes": "",
+      "id": 2
+    },
+    {
+      "location": "Somalia",
+      "date": "2026-01-30",
+      "weather": "Mainly clear, 23°C",
+      "sunset": "05:50 PM",
+      "hospitals": 0,
+      "disasters": "No nearby disasters",
+      "mediaNoise": "Low",
+      "notes": "",
+      "id": 3
     }
   ],
   "savedLocations": [
