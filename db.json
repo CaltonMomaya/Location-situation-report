@@ -1,0 +1,24 @@
+{
+  "reports": [
+    {
+      "id": 1,
+      "location": "Kisii, Kenya",
+      "date": "2024-01-30",
+      "notes": "Good weather conditions",
+      "weather": "Light rain, 22°C",
+      "sunset": "6:42 PM",
+      "hospitals": 3,
+      "disasters": "None",
+      "mediaNoise": "Elevated"
+    }
+  ],
+  "savedLocations": [
+    {
+      "id": 1,
+      "name": "Kisii",
+      "country": "Kenya",
+      "coordinates": "-0.6817,34.7667",
+      "lastChecked": "2024-01-30"
+    }
+  ]
+}

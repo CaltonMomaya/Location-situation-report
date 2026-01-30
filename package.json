@@ -1,0 +1,15 @@
+{
+  "name": "location-situation-backend",
+  "version": "1.0.0",
+  "description": "JSON Server backend for Location Situation Report",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3001",
+    "dev": "json-server --watch db.json --port 3001"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "author": "",
+  "license": "ISC"
+}
